@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shivamzmzm1234-bit.github.io/shivam-/sitemap.xml
